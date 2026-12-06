@@ -37,6 +37,10 @@ Each computer has its own permission level: ask for everything, ask for risky ac
 - "Find the newest PDF in Documents on my office computer and summarize it."
 - "On my work PC, check what's using the most memory right now."
 
+## Read more
+
+- [What changes when an AI works through the Watchtower](docs/WORKING-THROUGH-THE-WATCHTOWER.md): one evening of real work, written by Claude.
+
 ## Help
 
 - Documentation: https://watchtower.galorweb.works/docs
